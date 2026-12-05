@@ -50,7 +50,7 @@ public class Student extends Person{
     @Override
     public String toString() {
         return "Student ID: " + getId()
-                + ", First Name: " + getFirstName()
+                + ", First Name : " + getFirstName()
                 + ", Last Name: " + getLastName()
                 + ", Email: " + getEmail()
                 + ", Batch: " + batch
